@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-image: linear-gradient(
+        rgba(7, 3, 2, 0.7),
+        rgba(3, 3, 2, 0.7)),
+        url(img/htla\ hgo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cotainer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background-image: linear-gradient(
+        rgb(0,0,0,0.7),
+        rgb(0,0,0,0.7)),
+        url(img/menu.jpeg);
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        background-size: cover;
+        min-height: 70vh;
+        display: flex;
+        align-items: center;
+}
+
+.menu{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+     width: 80px;
+    border-radius: 50%;
+    color: #FFFDFC;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #FFFDFC;
+    display: block;
+    font-weight: 600;
+}
+
+.menu .navbar ul li a:hover{
+    color: #CE967B;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.header-content {
+    text-align: center;
+}
+
+.header-content h1 {
+    font-size: 75px;
+    line-height: 80px;
+    color: #F9FAFC;
+    text-transform: ;
+    margin-bottom: 35px;
+}
+
+.header-content p {
+    font-size: 16px;
+    color: #c5c5c5;
+    padding: 0 250px;
+    margin-bottom: 25px;
+}
+
+.btn-1 {
+    display: inline-block;
+    padding: 11px 35px;
+    background-color: #CE967B;
+    color: #F9FAFC;
+    text-transform: uppercase;
+}
+
+.btn-1:hover {
+    background-color: #ebad8d;
+}
+
+.Taller {
+    background-image: linear-gradient(
+        rgba(98, 51, 24, 0.7),
+        rgba(93, 85, 53, 0.7)),
+        url(img/orange.jpg);
+    padding: 100px 0;
+    background-color: #d1981e;
+    position: relative;
+}
+
+.Taller-content {
+    text-align: center;
+}
+
+.Taller-content h2 {
+    font-size: 55px;
+    line-height: 70px;
+    color: #0b0b0e;
+    text-transform: uppercase;
+    padding: 0 250px;
+    margin-bottom: 15px;
+}
+
+.txt-p {
+    font-size: 16px;
+    color: #c1c6d1;
+    padding: 0 25px;
+}
+
+.mascaras-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.mascaras-1 {
+    padding: 0 25px;
+}
+
+.mascaras-1 img {
+    width: 200px;
+}
+
+.mascaras-img {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.mascaras-1 h3 {
+    color: #868891;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.Historia {
+    background-image: linear-gradient(
+        rgba(20, 19, 15, 0.7),
+        rgba(48, 45, 45, 0.7)),
+        url(img/todos\ mcara.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 100px 0;
+    
+}
+
+.Histora-content {
+    text-align: center;
+}
+
+.Histora-content h2 {
+    font-size: 55px;
+    line-height: 70px;
+    color: #ababbd;
+    text-transform: uppercase;
+    padding: 0 250px;
+    margin-bottom: 15px;
+}
+
+.Histora-content p {
+    font-size: 16px;
+    color: #c5c5c5;
+    margin-bottom: 50px;
+    padding: 0 100px;
+}
+
+.Historia-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.Proceso {
+    display: flex;
+}
+
+.Proceso-1 {
+    background-image: linear-gradient(
+        rgba(162, 104, 16, 0.7),
+        rgba(35, 16, 2, 0.7)),
+        url(img/orange.jpg);
+    width: 50%;
+    padding: 100px 250px 100px 100px;
+    background-color: #892a0a;
+}
+
+.Proceso-2 {
+    background-image: url(img/PASOS\ MODIF.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+}
+
+.Proceso-3 {
+    background-image: url(img/materiales\ cap.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+}
+h2 {
+    font-size: 55px;
+    line-height: 70px;
+    color: #000000;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #f2f2f3;
+    margin: 25px 0 45px 0;
+}
+
+.Galeria {
+    background-image: linear-gradient(
+        rgba(17, 15, 12, 0.7),
+        rgba(73, 70, 69, 0.7)),
+        url(img/htla\ hgo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.Galeria-content {
+    font-size: 75px;
+    margin-top: 2%;
+    text-align: center;
+}
+
+.Galeria-content h2 {
+    font-size: 70px;
+    line-height: 70px;
+    color: #a5a5ac;
+    text-transform: uppercase;
+    padding: 0 250px;
+    margin-bottom: 15px;
+}
+
+.Galeria-content p {
+    font-size: 17px;
+    color: #c5c5c5;
+    padding: 0 250px;
+    margin-bottom: 25px;
+}
+
+.Galeria-1 {
+    margin-top: 3%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: scroll;
+}
+
+.elemento {
+    flex: 1 0 auto;
+    margin: 0 50px;
+    background-color: #d1981e;
+    width: 500px;
+    height: 300px;
+}
+
+.elemento img {
+    width: 500px;
+    height: 300px;
+}
+
+.Contacto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(
+        rgba(17, 15, 12, 0.7),
+        rgba(73, 70, 69, 0.7)),
+        url(img/orange.jpg);
+        background-repeat: no-repeat;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.img-4 {
+    width: 80px;
+    border-radius: 30%;
+}
+
+.Contacto-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.txt-4 {
+    font-size: 17px;
+    color: #c5c5c5;
+    padding: 0 250px;
+    margin-bottom: 25px;
+}
+
+.Contacto-1 {
+    padding: 15px 55px;
+}
+
+.Contacto-1 img {
+    width: 250px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.Contacto-1 h3 {
+    font-size: 25px;
+    color: #0b0b0e;
+    line-height: 0;
+}
+
+.face img {
+    width: 30px;
+}
+.insta img {
+    width: 30px;
+}
+
+@media(max-width:991px) {
+
+    .menu {
+        padding: 30px;
+    }
+
+    .menu label {
+        display: initial;
+    }
+
+    .menu .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #0b0b0e;
+        display: none;
+    }
+
+    .menu .navbar ul li {
+        width: 100%;
+    }
+
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .header {
+        min-height: 0vh;
+    }
+
+    .header-content {
+        padding: 100px 30px;
+    }
+
+    .header-content p {
+        padding: 0;
+    }
+
+    .Taller {
+        padding: 30px;
+    }
+
+    .Taller-content h2 {
+        padding: 0;
+    }
+
+    .txt-p {
+        padding: 0;
+    }
+
+    .mascaras-group {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+
+    .Historia {
+        padding: 30px;
+    }
+
+    .Histora-content h2 {
+        padding: 0;
+    }
+
+    .Historia-group {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+
+    .Proceso {
+        flex-direction: column;
+       
+    }
+
+    .Proceso-1 {
+        width: 100%;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .Proceso-2, .Proceso-3 {
+        display: none;
+    }
+
+    .Galeria {
+        padding: 30px;
+    }
+
+    .Galeria-content h2 {
+        width: 100%;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .Galeria-content p {
+        width: 100%;
+        padding: 30px;
+        text-align: center;
+    }
+}
+}
+
